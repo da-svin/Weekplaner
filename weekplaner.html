@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width =device-width , initial-scale = 1.0">
+    <title>Wochenplaner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="planer.css">
+</head>
+
+<body>
+<!--Überschrift-->
+<h1>Wochenplaner</h1>
+
+
+<!--Button part-->
+<div class="top-bar">
+    <label for="event-menu-toggle" class="add-button">
+        + Termin hinzufügen
+    </label>
+
+    <button type="button" class="pdf-button">
+        PDF exportieren
+    </button>
+
+</div>
+
+<!--checkbox part-->
+<input type="checkbox" id="event-menu-toggle">
+
+<div class="modal-overlay">
+    <div class="event-menu">
+
+        <label for="event-menu-toggle" class="close-button">×</label>
+
+        <h2 id="event-menu-title">Neuen Termin erstellen</h2>
+
+        <form>
+            <div class="form-group">
+                <label for="event-name">Terminname</label>
+                <input type="text" id="event-name" placeholder="z. B. Mathe lernen">
+            </div>
+
+            <div class="form-group">
+                <label for="event-day">Wochentag</label>
+                <select id="event-day">
+                    <option>Montag</option>
+                    <option>Dienstag</option>
+                    <option>Mittwoch</option>
+                    <option>Donnerstag</option>
+                    <option>Freitag</option>
+                    <option>Samstag</option>
+                    <option>Sonntag</option>
+                </select>
+            </div>
+
+            <div class="time-row">
+                <div class="form-group">
+                    <label for="start-time">Startzeit</label>
+                    <input type="time" id="start-time">
+                </div>
+
+                <div class="form-group">
+                    <label for="end-time">Endzeit</label>
+                    <input type="time" id="end-time">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="category">Kategorie</label>
+                <select id="category">
+                    <option value="study">Lernen</option>
+                    <option value="university">Uni</option>
+                    <option value="work">Arbeit</option>
+                    <option value="sport">Sport</option>
+                    <option value="private">Privat</option>
+                    <option value="important">Wichtig</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="note">Notiz</label>
+                <textarea id="note" placeholder="Kurze Notiz zum Termin..."></textarea>
+            </div>
+
+            <button type="button" class="save-button">
+                Termin speichern
+            </button>
+        </form>
+
+    </div>
+</div>
+
+<!--Tabellen Part -->
+
+<div class="calendar">
+    <div class="time-column">
+        <div class="day-header empty"></div>
+
+        <div class="time">06:00</div>
+        <div class="time">07:00</div>
+        <div class="time">08:00</div>
+        <div class="time">09:00</div>
+        <div class="time">10:00</div>
+        <div class="time">11:00</div>
+        <div class="time">12:00</div>
+        <div class="time">13:00</div>
+        <div class="time">14:00</div>
+        <div class="time">15:00</div>
+        <div class="time">16:00</div>
+        <div class="time">17:00</div>
+        <div class="time">18:00</div>
+        <div class="time">19:00</div>
+        <div class="time">20:00</div>
+        <div class="time">21:00</div>
+        <div class="time">22:00</div>
+    </div>
+
+    <div class="day-column">
+        <div class="day-header">Montag</div>
+        <div class="day-body"></div>
+    </div>
+
+    <div class="day-column">
+        <div class="day-header">Dienstag</div>
+        <div class="day-body"></div>
+    </div>
+
+    <div class="day-column">
+        <div class="day-header">Mittwoch</div>
+        <div class="day-body"></div>
+    </div>
+
+    <div class="day-column">
+        <div class="day-header">Donnerstag</div>
+        <div class="day-body"></div>
+    </div>
+
+    <div class="day-column">
+        <div class="day-header">Freitag</div>
+        <div class="day-body"></div>
+    </div>
+
+    <div class="day-column">
+        <div class="day-header">Samstag</div>
+        <div class="day-body"></div>
+    </div>
+
+    <div class="day-column">
+        <div class="day-header">Sonntag</div>
+        <div class="day-body"></div>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="planer.js"></script>
+
+</body>
+
+</html>
